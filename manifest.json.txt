@@ -1,0 +1,17 @@
+{
+  "short_name": "WalletWise",
+  "name": "WalletWise: AI Budget Tracker",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2488/2488749.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#4f46e5",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#4f46e5"
+}
